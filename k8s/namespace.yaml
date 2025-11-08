@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: estore-system
+  labels:
+    name: estore-system
+    app: e-store-management
